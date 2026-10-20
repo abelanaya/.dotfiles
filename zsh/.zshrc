@@ -139,9 +139,6 @@ esac
 # bun completions
 [ -s "/Users/abelanaya/.bun/_bun" ] && source "/Users/abelanaya/.bun/_bun"
 
-# opencode completions
-eval "$(opencode completion zsh)"
-
 # Set up fzf key bindings and fuzzy completion
 source <(fzf --zsh)
 

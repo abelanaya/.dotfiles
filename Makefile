@@ -28,7 +28,7 @@ install-prettier:
 	@sudo npm install -g prettier
 
 install-opencode:
-	@curl -fsSL https://opencode.ai/install | bash
+	@curl -fsSL https://opencode.ai/v2/install | bash
 
 install-herdr:
 	@curl -fsSL https://herdr.dev/install.sh | sh

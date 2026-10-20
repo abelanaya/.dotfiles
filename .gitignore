@@ -1,2 +1,6 @@
 install.sh
 .DS_Store
+opencode/.config/opencode/service.json
+herdr/.config/herdr/release-notes.json
+herdr/.config/herdr/herdr.sock.agent
+herdr/.config/herdr/session-snapshots
