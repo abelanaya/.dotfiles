@@ -123,7 +123,7 @@ if [[ -z xinput ]]; then
 fi
 
 if [[ -z $STOW_FOLDERS ]]; then
-    export STOW_FOLDERS="git,i3,nvim,tmux,zsh,rofi,kitty,dunst,scripts,polybar,Xresources,Gtkrc,fonts,neofetch,prettier,ghostty,karabiner,aerospace,herdr,agents,spaceman"
+    export STOW_FOLDERS="git,i3,nvim,tmux,zsh,rofi,kitty,dunst,scripts,polybar,Xresources,Gtkrc,fonts,neofetch,prettier,ghostty,karabiner,aerospace,herdr,rex,agents,spaceman"
 fi
 
 if [[ -z $DOTFILES ]]; then
