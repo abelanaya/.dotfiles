@@ -13,9 +13,8 @@ install-configs:
 	./installer.sh
 
 install-prerequisites-macos:
-	brew tap FelixKratz/formulae satococoa/tap
-	brew trust FelixKratz/formulae
-	brew install libtool pkg-config automake ripgrep python3 xclip npm nmap dnsmap gucharmap tree stow tree-sitter tree-sitter-cli wget ninja cmake gettext curl gh zoxide tldr borders btop pdfgrep magicmark/tap/spacelist lazygit lazydocker maccy direnv thefuck gh eza satococoa/tap/git-worktreeinclude hunk
+	brew tap satococoa/tap
+	brew install libtool pkg-config automake ripgrep python3 xclip npm nmap dnsmap gucharmap tree stow tree-sitter tree-sitter-cli wget ninja cmake gettext curl gh zoxide tldr btop pdfgrep magicmark/tap/spacelist lazygit lazydocker maccy direnv thefuck gh eza satococoa/tap/git-worktreeinclude hunk
 	brew install --cask raycast ghostty scroll-reverser karabiner-elements productdevbook/tap/portkiller
 
 install-prerequisites:
