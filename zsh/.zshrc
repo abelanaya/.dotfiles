@@ -142,5 +142,8 @@ esac
 # Set up fzf key bindings and fuzzy completion
 source <(fzf --zsh)
 
+# Opencode completions
+eval "$(opencode --completions zsh)"
+
 # Zoxide setup
 eval "$(zoxide init zsh)"
