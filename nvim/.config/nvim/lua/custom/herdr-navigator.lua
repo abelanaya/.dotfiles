@@ -7,7 +7,7 @@ return {
     config = function()
         local function nav(wincmd, dir)
             local prev = vim.api.nvim_get_current_win()
-            vim.cmd("wincmd " .. wincmd)
+            pcall(vim.cmd, "wincmd " .. wincmd)
             if vim.api.nvim_get_current_win() ~= prev then
                 return -- moved within Neovim
             end
@@ -20,6 +20,8 @@ return {
                 -- Target this pane explicitly: `--current` resolves to the server's
                 -- globally focused pane, which is not necessarily the one we are in.
                 vim.fn.system({ herdr, "pane", "focus", "--direction", dir, "--pane", vim.env.HERDR_PANE_ID })
+            elseif vim.env.REX_BLOCK and vim.env.REX_BLOCK ~= "" then
+                vim.fn.system({ "rex", "focus", dir, "--wrap" })
             elseif vim.env.TMUX and vim.env.TMUX ~= "" then
                 local tmux = { left = "Left", down = "Down", up = "Up", right = "Right" }
                 pcall(vim.cmd, "TmuxNavigate" .. tmux[dir])
@@ -28,6 +30,15 @@ return {
 
         local function map(lhs, wincmd, dir, desc)
             vim.keymap.set("n", lhs, function()
+                nav(wincmd, dir)
+            end, { silent = true, noremap = true, desc = desc })
+
+            vim.keymap.set("t", lhs, function()
+                if vim.bo.filetype == "fzf" then
+                    vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(lhs, true, false, true), "n", false)
+                    return
+                end
+                vim.cmd("stopinsert")
                 nav(wincmd, dir)
             end, { silent = true, noremap = true, desc = desc })
         end

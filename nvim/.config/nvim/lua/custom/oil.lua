@@ -11,6 +11,8 @@ return {
                 "icon",
             },
             keymaps = {
+                ["<C-h>"] = false,
+                ["<C-l>"] = false,
                 ["<C-p>"] = false,
                 ["<C-s>"] = false,
                 ["<C-v>"] = {
