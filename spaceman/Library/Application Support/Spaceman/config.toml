@@ -1,0 +1,49 @@
+version = 1
+
+[settings]
+mouse_follows_focus = "window"
+
+[settings.gaps]
+inner = 10
+left = 4
+right = 4
+
+[[workspaces]]
+workspace = 4
+monitor = "secondary"
+
+[[workspaces]]
+workspace = 7
+monitor = "main"
+
+[[workspaces]]
+workspace = 8
+monitor = "main"
+
+[[workspaces]]
+workspace = 2
+monitor = "secondary"
+
+[[workspaces]]
+workspace = 1
+monitor = "secondary"
+
+[shortcuts]
+modifier = "cmd"
+
+[shortcuts.bindings]
+"alt+cmd+k" = "focus up"
+"alt+shift+cmd+k" = "move-direction up"
+"cmd++" = "resize grow"
+"cmd+," = "balance"
+"cmd+." = "layout"
+"cmd+/" = "none"
+"cmd+=" = "none"
+"cmd+k" = "none"
+"cmd+m" = "fullscreen"
+"cmd+p" = "move-workspace next"
+"shift+cmd+," = "retile"
+"shift+cmd+f" = "float"
+"shift+cmd+k" = "none"
+"shift+cmd+space" = "none"
+"shift+cmd+tab" = "none"
