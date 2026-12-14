@@ -8,26 +8,6 @@ inner = 10
 left = 4
 right = 4
 
-[[workspaces]]
-workspace = 4
-monitor = "secondary"
-
-[[workspaces]]
-workspace = 7
-monitor = "main"
-
-[[workspaces]]
-workspace = 8
-monitor = "main"
-
-[[workspaces]]
-workspace = 2
-monitor = "secondary"
-
-[[workspaces]]
-workspace = 1
-monitor = "secondary"
-
 [shortcuts]
 modifier = "cmd"
 
