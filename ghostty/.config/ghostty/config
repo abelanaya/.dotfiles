@@ -29,6 +29,7 @@ keybind = shift+insert=paste_from_clipboard
 keybind = control+insert=copy_to_clipboard
 
 # Bind ALT + some letters to allow keybinds of ALT in nvim work
+keybind = alt+a=text:\x1b\x61
 keybind = alt+q=text:\x1b\x71
 keybind = alt+w=text:\x1b\x77
 keybind = alt+e=text:\x1b\x65
@@ -39,7 +40,6 @@ keybind = alt+h=text:\x1b\x68
 keybind = alt+j=text:\x1b\x6a
 keybind = alt+k=text:\x1b\x6b
 keybind = alt+l=text:\x1b\x6c
-keybind = alt+v=text:\x1b\x76
 keybind = alt+u=text:\x1b\x75
 keybind = alt+y=text:\x1b\x79
 keybind = alt+shift+y=text:\x1b\x59
