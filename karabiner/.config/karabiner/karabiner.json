@@ -98,6 +98,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -156,6 +157,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -414,6 +416,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -472,6 +475,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -501,7 +505,8 @@
                                             "^org\\.alacritty$",
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_if"
                                     }
@@ -555,6 +560,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -622,6 +628,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -684,6 +691,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -751,6 +759,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -813,6 +822,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -876,6 +886,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -939,6 +950,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1002,6 +1014,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1065,6 +1078,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1123,6 +1137,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1186,6 +1201,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1276,7 +1292,8 @@
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
@@ -1308,7 +1325,8 @@
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
@@ -1343,7 +1361,8 @@
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
@@ -1381,7 +1400,8 @@
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
@@ -1413,7 +1433,8 @@
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
@@ -1448,7 +1469,8 @@
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$",
-                                            "^com\\.mitchellh\\.ghostty$"
+                                            "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$"
                                         ],
                                         "type": "frontmost_application_unless"
                                     }
@@ -1485,6 +1507,7 @@
                                             "^com\\.microsoft\\.rdc\\.macos$",
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1523,6 +1546,7 @@
                                             "^com\\.microsoft\\.rdc\\.macos$",
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1561,6 +1585,7 @@
                                             "^com\\.microsoft\\.rdc\\.macos$",
                                             "^tv\\.parsec\\.www$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
@@ -1660,6 +1685,7 @@
                                             "^net\\.kovidgoyal\\.kitty$",
                                             "^com\\.github\\.wez\\.wezterm$",
                                             "^com\\.mitchellh\\.ghostty$",
+                                            "^com\\.superlogical\\.rex$",
                                             "^com\\.philandro\\.anydesk$",
                                             "^com\\.moonlight-stream\\.Moonlight$"
                                         ],
